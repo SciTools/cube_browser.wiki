@@ -16,8 +16,8 @@
 1. How do we support custom user plot-types?
 1. How do we deal with colorbars that cover the whole data range?
 1. How do we support plotting of wind barbs and quiver plots i.e. where two cubes will be required?
-1. What level of caching is required? We only want to avoid loading the same data more than once.
+1. What level of caching is required? We want to avoid loading the same data more than once.
 1. How do we perform efficient redraws?
-1. How do make control the figure as a widget?
+1. How do we control the figure as a widget?
    * See [mpl PR #5754](https://github.com/matplotlib/matplotlib/pull/5754)
-1. How do we allow mpl event handling and picking?
+1. How do we allow/expose mpl event handling and picking?
