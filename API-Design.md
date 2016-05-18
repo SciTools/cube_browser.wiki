@@ -1,4 +1,4 @@
-## Open Questions
+## Open Design Questions
 
 1. How do I relate the cube to the plot-type?
 1. How do I relate the plot-type to the axes and the figure?
