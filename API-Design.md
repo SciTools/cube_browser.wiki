@@ -9,7 +9,8 @@
    * specifically, `iris.plot.plot`, and `iris.plot.scatter`
 1. Is the plot-type given the specific data to plot OR is it told how to slice its whole cube in order to generate a plot?
 1. How do we lock a coordinate to a fixed value for a specific plot, where we don't want that dimension to slide?
-1. How do I add coastlines?
+1. How do we add coastlines?
+   * How we allow general usage of cartopy features?
 1. How do I change/decorate/style the figure and/or plot at each slider refresh? e.g. 
    * I want the plot title to update on sliding.
    * I want to add a legend to a plot
