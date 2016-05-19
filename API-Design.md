@@ -22,3 +22,5 @@
 1. How do we control the figure as a widget?
    * See [mpl PR #5754](https://github.com/matplotlib/matplotlib/pull/5754)
 1. How do we allow/expose mpl event handling and picking?
+1. How do we allow customisation of a slider? e.g.
+   * For a `time` slider the user wants a different date format
